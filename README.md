@@ -52,7 +52,7 @@ After running MARMZ, your Downloads folder will organize itself like this:
 Clone or download the script, then simply run it:
 
 ```bash
-git clone https://github.com/yourname/marmz.git
+git clone https://github.com/ScholarSphinx/marmz.git
 cd marmz
 python marmz.py
 ```
